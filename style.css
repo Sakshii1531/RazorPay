@@ -1,0 +1,41 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+} */
+
+#card{
+    transition: all ;
+    transition-duration: 1s;
+}
+
+ #card:hover{
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.545);
+
+}
+
+.corefeaturesection{
+    background-size: 100% 100%;
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+}
+
+.companiesList{
+    animation: 10s infinite linear moveCompany;
+}
+
+@keyframes moveCompany {
+    0%{
+        top:0;
+    }
+    100%{
+        top: -50%;
+    }
+}
+
+.CTAsection{
+    background-size: 100% 100%;
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+}

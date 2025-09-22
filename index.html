@@ -1,0 +1,1748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              fontFamily: {
+                mullish: ["Mulish","sans-serif"],
+              },
+              colors: {
+                deepBlue: "#02042a",
+                lightBlue: "#2b84ea",
+                lightBlue300: "#4b94ed",
+                lightBlue500: "#0b72e7",
+                greenLight: "#61cea6",
+                grayText: "#818597",
+                lightGray: "#e2e2e2",
+                greyBlue: "#344a6c",
+                deepBlueHead: "#162f56",
+                gray2: "#525a76",
+
+              }
+            }
+          }
+        }
+      </script>
+
+    <title>RazorPay</title>
+
+    <!-- google font -->
+     <link rel="preconnect" href="https://fonts.googleapis.com"/>
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+     <link  href="https://fonts.googleapis.com/css2?family=mulish:wght@200;300;400;500;600;700;800;900&display=swap"
+     rel="stylesheet"
+     />
+</head>
+<body>
+
+    <div  class="overflow-x-hidden relative w-full">
+      <!-- navbar -->
+    <nav class="bg-deepBlue">
+      <div class="relative w-[1080px] mx-auto flex items-center justify-between">
+
+        <!-- logo -->
+         <a href="/" class="cursor-pointer py-7 pr-7">
+          <img src="./assets/logo.svg"
+          width="125px"
+          height="30px">
+         </a>
+
+         <ul class="flex space-x-6">
+          <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer transition-all duration-200
+          relative group">
+          <a href="#">Payments</a>
+          
+          <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block transition-all duration-200"></div>
+          </li>
+
+          <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer transition-all duration-200
+          relative group">
+          <a href="#">Banking</a>
+          
+          <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block transition-all duration-200"></div>
+          </li>
+
+          <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer transition-all duration-200
+          relative group">
+          <a href="#">Line of Credit</a>
+          
+          </li>
+
+          <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer transition-all duration-200
+          relative group">
+          <a href="#">Payroll</a>
+          
+          </li>
+
+          <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer transition-all duration-200
+          relative group">
+          <a href="#">Resources</a>
+          
+          <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block transition-all duration-200"></div>
+          </li>
+
+          <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer transition-all duration-200
+          relative group">
+          <a href="#">Support</a>
+          
+          <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block transition-all duration-200"></div>
+          </li>
+
+          <li class="text-white font-mullish py-7 hover:text-lightBlue cursor-pointer transition-all duration-200
+          relative group">
+          <a href="#">Pricing</a>
+          
+          <div class="absolute bottom-0 w-full h-1 bg-lightBlue hidden group-hover:block transition-all duration-200"></div>
+          </li>
+         </ul>
+
+         <div class="flex space-x-6">
+          <img 
+          src="./assets/india-flag.svg"
+          width="28px"
+          height="20px">
+
+          <button class="py-3 px-5 font-mullish text-white border-lightBlue border rounded-sm
+          text-sm font-bold">Log in</button>
+
+          <button class="py-2 px-4 font-mullish rounded-sm text-sm bg-white text-lightBlue300 border transition-all duration-200
+          hover:text-lightBlue500 flex flex-row gap-1">Sign Up  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32" stroke-width="1.5" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+          </svg></button>
+          
+         </div>
+      </div>
+        
+    </nav>
+
+    <!-- Hero-Section -->
+     <section
+       class="relative bg-deepBlue">
+
+      <div class="w-10/12 max-w-[1080px] flex flex-row justify-between items-center mx-auto ">
+         <!-- left-part -->
+         <div class="space-y-8">
+
+           <h1 class="text-white font-mullish font-bold text-[40px] leading-[1.2]">
+            Power your finance, grow your business
+           </h1>
+
+           <div class="w-6 h-1 bg-greenLight"></div>
+
+           <p class="font-mullish text-[18px] leading-7 text-white opacity-70">
+            Accept payments from customers. Automate payments to vendors &
+            employees. Never run out of working capital.
+           </p>
+
+           <button class="bg-lightBlue text-white rounded-md font-bold font-mullish
+           hover:bg-lightBlue500 transition-all duration-200 py-[14px] px-[18px] flex flex-row">
+           Sign Up Now
+          </button>
+           
+         </div>
+
+         <!-- right-part -->
+            <img src="./assets/hero-illustration.jpg" 
+             class="w-full max-w-[680px]">
+         </div>
+
+        <!-- shape-part -->
+       <div class="w-[103%] absolute left-0 right-0">
+          <img src="./assets/hero-shape.svg" alt=""
+          class="w-full ">
+       </div>
+     </section>
+
+     <!-- feature-section -->
+      <section class="relative mt-[190px] overflow-hidden">
+        <img src="./assets/feature-section1-dottedrows.png" alt="" loading="lazy"
+        width="233"
+        height="167"
+        class="absolute -top-[8rem] left-[10rem] inline-block  -z-10">
+
+        <img src="./assets/feature-section1-dottedrows.png" alt="" loading="lazy"
+        width="233"
+        height="167"
+        class="absolute top-[1rem] right-0 inline-block rotate-180">
+
+        <div class="relative w-11/12 max-w-[1080px] mx-auto pt-4">
+
+          <h2 class="font-mullish font-extrabold text-center text-2xl leading-[1.2]">
+             Accept Payments with RazorPay Payment Suite 
+          </h2>
+        
+          <div class="w-6 h-1 bg-greenLight mx-auto mt-4 mb-6"></div>
+
+            <!-- content-box -->
+         <div class="w-full min-h-[520px] bg-white flex rounded-md relative p-10 py-12 border">
+            <!-- left-section -->
+           <div class="flex flex-col justify-between w-full ">
+              <h3 class="font-mullish font-bold text-[28px] leading-10 max-w-[500px]">
+                Supercharge your business with the all-powerfull
+                 <span class="text-lightBlue">Payment Gateway</span>
+              </h3>
+              <ul class="space-y-2">
+
+                 <li class="font-mullish flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                 <span>100+ Payment Methods</span>
+                 </li>
+
+                 <li class="font-mullish flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                  <span>Industry Leading Success Rate</span>
+                 </li>
+
+                 <li class="font-mullish flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                  <span>Superior Checkout Experience</span>
+                 </li>
+
+                 <li class="font-mullish flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                  <span>Easy to Integrate</span>
+                 </li>
+
+                 <li class="font-mullish flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                  <span>Instant settlements from day 1</span>
+                 </li>
+
+                 <li class="font-mullish flex items-center space-x-2">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                  <span>In-depth Reporting and Insights</span>
+                 </li>
+              </ul>
+
+               <!-- button -->
+             <div class="flex flex-row items-center space-x-4">
+                 <button class="bg-lightBlue text-white rounded-md font-bold font-mullish
+                 hover:bg-lightBlue500 transition-all duration-200 py-[14px] px-[18px] flex flex-row gap-1">
+                 Sign Up Now
+                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32" stroke-width="1.5" 
+                       stroke="currentColor" class="size-6 mt-1">
+                         <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                 </svg>
+                </button>
+
+                 <!-- hyper-link -->
+                 <div class="flex flex-row items-center cursor-pointer group">
+                    <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                    transition-all duration-200 flex flex-row">
+                    Know More
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                      stroke="currentColor" class="size-4 mt-1">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                    </svg>
+                    
+                    </a>
+                 </div>
+             </div>
+           </div>
+           <img src="./assets/payment-suite.png" alt=""
+           class="max-w-[600px] absolute right-0 bottom-0">
+         </div>
+
+         
+         <div class="w-full grid grid-cols-3 gap-4 mt-10" id="box">
+          <!-- Box-1 -->
+           <div class="w-full min-h-[15rem] relative cursor-pointer" id="card">
+            <img src="./assets/payment-link-icon.svg" alt="" id="circleimage"
+            class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[8]
+            transition-all duration-200">
+            <!-- box-shape -->
+             <svg
+              viewBox="0 0 349.32501220703125"
+              xmlns="http://www.w3.org/2000/svg"
+              preserveAspectRatio="none"
+              class="strok-1 stroke-[#818597] h-full w-full absolute z-[90] transition-all duration-200"
+              style="stroke-opacity: 0.15">
+              
+              <path
+               d="m 0 6
+               a 6 6 0 0 1 6 -6
+               h 250.32501220703125
+               a 16 16 0 0 1 11 5
+               l 77 77
+               a 16 16 0 0 1 5 11 
+               v 126
+               a 6 6 0 0 1 -6 6
+               h -337.32501220703125
+               a 6 6 0 0 1 -6 -6
+               z"
+               fill="#fff"
+               ></path>
+            </svg>
+
+            <!-- box-content -->
+            <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+              <div>
+                <h3 class="font-mullish font-bold text-deepBlueHead leading-[1.2] text-[1.375rem]">
+                  Payment Links
+                </h3>
+                <p class="font-mullish text-grayText mt-6">
+                  Share payment link via an email, SMS,
+                  messenger, chatbox etc. and get paid immediately
+                </p>
+              </div>
+
+              <!-- hyper-link -->
+              <div class="flex flex-row items-center cursor-pointer group">
+                <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                transition-all duration-200 flex flex-row">
+                Know More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-4 mt-1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+                
+                </a>
+             </div>
+             </div>
+           </div>
+          <!-- Box-2 -->
+          <div class="w-full min-h-[15rem] relative cursor-pointer" id="card">
+            <img src="./assets/payment-pages-icon.svg" alt="" id="circleimage"
+            class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[8]
+            transition-all duration-200">
+            <!-- box-shape -->
+             <svg
+              viewBox="0 0 349.32501220703125"
+              xmlns="http://www.w3.org/2000/svg"
+              preserveAspectRatio="none"
+              class="strok-1 stroke-[#818597] h-full w-full absolute z-[90] transition-all duration-200"
+              style="stroke-opacity: 0.15">
+              
+              <path
+               d="m 0 6
+               a 6 6 0 0 1 6 -6
+               h 250.32501220703125
+               a 16 16 0 0 1 11 5
+               l 77 77
+               a 16 16 0 0 1 5 11 
+               v 126
+               a 6 6 0 0 1 -6 6
+               h -337.32501220703125
+               a 6 6 0 0 1 -6 -6
+               z"
+               fill="#fff"
+               ></path>
+            </svg>
+
+            <!-- box-content -->
+            <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+              <div>
+                <h3 class="font-mullish font-bold text-deepBlueHead leading-[1.2] text-[1.375rem]">
+                  Payment Pages
+                </h3>
+                <p class="font-mullish text-grayText mt-6">
+                  Take your store online instantly with zero coding. 
+                  Accept international & domestic payments.
+                </p>
+              </div>
+
+              <!-- hyper-link -->
+              <div class="flex flex-row items-center cursor-pointer group">
+                <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                transition-all duration-200 flex flex-row">
+                Know More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-4 mt-1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+                
+                </a>
+             </div>
+             </div>
+           </div>
+          <!-- Box-3 -->
+          <div class="w-full min-h-[15rem] relative cursor-pointer" id="card">
+            <img src="./assets/payment-button.svg" alt="" id="circleimage"
+            class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[8]
+            transition-all duration-200">
+            <!-- box-shape -->
+             <svg
+              viewBox="0 0 349.32501220703125"
+              xmlns="http://www.w3.org/2000/svg"
+              preserveAspectRatio="none"
+              class="strok-1 stroke-[#818597] h-full w-full absolute z-[90] transition-all duration-200"
+              style="stroke-opacity: 0.15">
+              
+              <path
+               d="m 0 6
+               a 6 6 0 0 1 6 -6
+               h 250.32501220703125
+               a 16 16 0 0 1 11 5
+               l 77 77
+               a 16 16 0 0 1 5 11 
+               v 126
+               a 6 6 0 0 1 -6 6
+               h -337.32501220703125
+               a 6 6 0 0 1 -6 -6
+               z"
+               fill="#fff"
+               ></path>
+            </svg>
+
+            <!-- box-content -->
+            <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+              <div>
+                <h3 class="font-mullish font-bold text-deepBlueHead leading-[1.2] text-[1.375rem]">
+                  Payment Buttons
+                </h3>
+                <p class="font-mullish text-grayText mt-6">
+                  Create, Copy & Collect With Payment Button.Collect one time or subscription payments & more.
+                </p>
+              </div>
+
+              <!-- hyper-link -->
+              <div class="flex flex-row items-center cursor-pointer group">
+                <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                transition-all duration-200 flex flex-row">
+                Know More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-4 mt-1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+                
+                </a>
+             </div>
+             </div>
+           </div>
+          <!-- Box-4 -->
+          <div class="w-full min-h-[15rem] relative cursor-pointer" id="card">
+            <img src="./assets/subscriptions-icon.svg" alt="" id="circleimage"
+            class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[8]
+            transition-all duration-200">
+            <!-- box-shape -->
+             <svg
+              viewBox="0 0 349.32501220703125"
+              xmlns="http://www.w3.org/2000/svg"
+              preserveAspectRatio="none"
+              class="strok-1 stroke-[#818597] h-full w-full absolute z-[90] transition-all duration-200"
+              style="stroke-opacity: 0.15">
+              
+              <path
+               d="m 0 6
+               a 6 6 0 0 1 6 -6
+               h 250.32501220703125
+               a 16 16 0 0 1 11 5
+               l 77 77
+               a 16 16 0 0 1 5 11 
+               v 126
+               a 6 6 0 0 1 -6 6
+               h -337.32501220703125
+               a 6 6 0 0 1 -6 -6
+               z"
+               fill="#fff"
+               ></path>
+            </svg>
+
+            <!-- box-content -->
+            <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+              <div>
+                <h3 class="font-mullish font-bold text-deepBlueHead leading-[1.2] text-[1.375rem]">
+                 subscriptions
+                </h3>
+                <p class="font-mullish text-grayText mt-6">
+                  subscription plans with automated recurring transactions on various payment modes.
+                </p>
+              </div>
+
+              <!-- hyper-link -->
+              <div class="flex flex-row items-center cursor-pointer group">
+                <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                transition-all duration-200 flex flex-row">
+                Know More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-4 mt-1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+                
+                </a>
+             </div>
+             </div>
+           </div>
+          <!-- Box-5 -->
+          <div class="w-full min-h-[15rem] relative cursor-pointer" id="card">
+            <img src="./assets/route-icon.svg" alt="" id="circleimage"
+            class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[8]
+            transition-all duration-200">
+            <!-- box-shape -->
+             <svg
+              viewBox="0 0 349.32501220703125"
+              xmlns="http://www.w3.org/2000/svg"
+              preserveAspectRatio="none"
+              class="strok-1 stroke-[#818597] h-full w-full absolute z-[90] transition-all duration-200"
+              style="stroke-opacity: 0.15">
+              
+              <path
+               d="m 0 6
+               a 6 6 0 0 1 6 -6
+               h 250.32501220703125
+               a 16 16 0 0 1 11 5
+               l 77 77
+               a 16 16 0 0 1 5 11 
+               v 126
+               a 6 6 0 0 1 -6 6
+               h -337.32501220703125
+               a 6 6 0 0 1 -6 -6
+               z"
+               fill="#fff"
+               ></path>
+            </svg>
+
+            <!-- box-content -->
+            <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+              <div>
+                <h3 class="font-mullish font-bold text-deepBlueHead leading-[1.2] text-[1.375rem]">
+                  Route
+                </h3>
+                <p class="font-mullish text-grayText mt-6">
+                  Split incoming payments auto-matically to vendor's accounts, manage marketplace money flow...
+                </p>
+              </div>
+
+              <!-- hyper-link -->
+              <div class="flex flex-row items-center cursor-pointer group">
+                <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                transition-all duration-200 flex flex-row">
+                Know More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-4 mt-1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+                
+                </a>
+             </div>
+             </div>
+           </div>
+          <!-- Box-6 -->
+          <div class="w-full min-h-[15rem] relative cursor-pointer" id="card">
+            <img src="./assets/smart-collect-icon.svg" alt="" id="circleimage"
+            class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[8]
+            transition-all duration-200">
+            <!-- box-shape -->
+             <svg
+              viewBox="0 0 349.32501220703125"
+              xmlns="http://www.w3.org/2000/svg"
+              preserveAspectRatio="none"
+              class="strok-1 stroke-[#818597] h-full w-full absolute z-[90] transition-all duration-200"
+              style="stroke-opacity: 0.15">
+              
+              <path
+               d="m 0 6
+               a 6 6 0 0 1 6 -6
+               h 250.32501220703125
+               a 16 16 0 0 1 11 5
+               l 77 77
+               a 16 16 0 0 1 5 11 
+               v 126
+               a 6 6 0 0 1 -6 6
+               h -337.32501220703125
+               a 6 6 0 0 1 -6 -6
+               z"
+               fill="#fff"
+               ></path>
+            </svg>
+
+            <!-- box-content -->
+            <div class="z-[100] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+              <div>
+                <h3 class="font-mullish font-bold text-deepBlueHead leading-[1.2] text-[1.375rem]">
+                  Smart Collect
+                </h3>
+                <p class="font-mullish text-grayText mt-6">
+                  Automatically reconcile incoming NEFT, RTGS,IMPS, UPT payments using Virtual Accounts & UPi-IDs.
+                </p>
+              </div>
+
+              <!-- hyper-link -->
+              <div class="flex flex-row items-center cursor-pointer group">
+                <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                transition-all duration-200 flex flex-row">
+                Know More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-4 mt-1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+                
+                </a>
+             </div>
+             </div>
+           </div>
+         </div>
+
+         </div>
+      </section>
+    
+      <!-- feature-section-2 -->
+
+      <section
+      class="bg-[url(./assets/feature-section-2BG.svg)] bg-no-repeat bg-cover pt-[10rem] pb-[350px] mt-14 ">
+        
+        <div class="w-10/12 max-w-[1080px] mx-auto relative pt-4">
+
+          <h2 class="font-mullish font-extrabold text-center text-white text-2xl leading-[1.2]">
+            Explore Razorpay Business Banking
+          </h2>
+          
+          <div class="w-6 h-1 bg-greenLight mx-auto mt-4 mb-20"></div>
+          
+          <!-- main-feature-box -->
+          <div class="w-full min-h-[440px] flex flex-col relative">
+            <img src="./assets/x-flame-1.png" alt=""
+            loading="lazy"
+            class="absolute -top-[142px] -left-[140px] w-[200px]">
+            <img src="./assets/x-flame-2.png" alt=""
+            loading="lazy"
+            class="absolute top-[150px] -right-[180px] w-[200px]">
+
+             <!-- content-box -->
+             <div class="w-full relative py-12 bg-[#181c2e] border border-slate-700 rounded-md z-20">
+               <!-- left-part -->
+                <div class="flex flex-col justify-between items-start h-full w-full gap-12 z-20 ">
+
+                  <h3 class="text-white font-mullish font-bold text-[28px] leading-10 max-w-[500px]">
+                    Manage your company's finances with
+                    <img src="./assets/razorpayX.svg" alt=""
+                    loading="lazy"
+                    width="168px"
+                    height="32px"
+                    class="inline">
+                    <span class="text-greenLight">Business Banking</span>
+                  </h3>
+
+                  <ul class="space-y-2">
+                    <li class="font-mullish flex items-center space-x-2 text-white">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                      <span> Open a fully digital current account</span>
+                    </li>
+
+                    <li class="font-mullish flex items-center space-x-2 text-white">
+                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                      <span>Automate payables & compliment payments</span>
+                    </li>
+
+                    <li class="font-mullish flex items-center space-x-2 text-white">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                     <span> Simplify and track spends with Corparate cards</span>
+                    </li>
+
+                    <li class="font-mullish flex items-center space-x-2 text-white">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-6 text-greenLight">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                  </svg>
+                      <span>View financial insights at a glance</span>
+                    </li>
+                  </ul>
+
+                  <div class="flex flex-row items-center space-x-4 w-full">
+                    <button class=" relative bg-lightBlue text-white flex items-center justify-start
+                            py-[14px] px-[18px] md:pr-[90px] rounded-md font-mullish font-bold
+                            hover:bg-lightBlue500 transition-all duration-200" > 
+                      Sign Up
+                      <div class="w-12 h-[60px] bg-greenLight absolute right-6 skew-x-[20deg] flex justify-center items-center">
+                        <!-- arrow -->
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32" stroke-width="1.5" 
+                       stroke="currentColor" class="size-6 mt-1 -skew-x-[20deg]">
+                         <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                      </svg>
+                      </div>
+                      
+                    </button>
+
+                    <!-- hyperlink -->
+                    <div class="flex flex-row items-center cursor-pointer group">
+                      <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-lightBlue
+                      transition-all duration-200 flex flex-row">
+                      Know More
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                        stroke="currentColor" class="size-4 mt-1">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                      </svg>
+                      
+                      </a>
+                   </div>
+                  </div>
+                </div>
+                <!-- background-image -->
+              <img src="./assets/buisness-banking.png" alt=""
+              loading="lazy"
+              class="max-w-[600px] absolute right-0 bottom-0 z-4">
+             </div>
+            
+
+             <!-- card -->
+              <div class="grid grid-cols-3 w-full gap-4 my-14">
+                <!-- box-1 -->
+                <div class="w-full min-h-[15rem] relative cursor-pointer featureCard2" >
+                  <img src="./assets/current-icon.svg" alt=""
+                  class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[80]
+                  transition-all duration-200">
+                  <!-- box-shape -->
+                   <svg
+                    viewBox="0 0 349.32501220703125"
+                    xmlns="http://www.w3.org/2000/svg"
+                    preserveAspectRatio="none"
+                    class="stroke-1 stroke-[#525a76] h-full w-full absolute z-[90] transition-all duration-200"
+                    style="stroke-opacity: 0.8"
+                    >
+                    
+                    <path
+                     d="m 0 6
+                     a 6 6 0 0 1 6 -6
+                     h 250.32501220703125
+                     a 16 16 0 0 1 11 5
+                     l 77 77
+                     a 16 16 0 0 1 5 11 
+                     v 126
+                     a 6 6 0 0 1 -6 6
+                     h -337.32501220703125
+                     a 6 6 0 0 1 -6 -6
+                     z"
+                     fill="#fff"
+                     ></path>
+                  </svg>
+      
+                  <!-- box-content -->
+                  <div class="z-[1000] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                    <div>
+                      <h3 class="font-mullish font-bold text-white leading-[1.2] text-[1.375rem]">
+                       Current Account
+                      </h3>
+                      <p class="font-mullish text-grayText mt-6">
+                        Current accounts for fast-growing businesses, supported by the best-in-class technology
+                      </p>
+                    </div>
+      
+                    <!-- hyper-link -->
+                    <div class="flex flex-row items-center cursor-pointer group">
+                      <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                      transition-all duration-200 flex flex-row">
+                      Know More
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                        stroke="currentColor" class="size-4 mt-1">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                      </svg>
+                      
+                      </a>
+                   </div>
+                   </div>
+                 </div>
+                 <!-- box-2 -->
+                 <div class="w-full min-h-[15rem] relative cursor-pointer featureCard2" >
+                  <img src="./assets/capital-credit-icon.svg" alt=""
+                  class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[80]
+                  transition-all duration-200">
+                  <!-- box-shape -->
+                   <svg
+                    viewBox="0 0 349.32501220703125"
+                    xmlns="http://www.w3.org/2000/svg"
+                    preserveAspectRatio="none"
+                    class="stroke-1 stroke-[#525a76] h-full w-full absolute z-[90] transition-all duration-200"
+                    style="stroke-opacity: 0.8"
+                    >
+                    
+                    <path
+                     d="m 0 6
+                     a 6 6 0 0 1 6 -6
+                     h 250.32501220703125
+                     a 16 16 0 0 1 11 5
+                     l 77 77
+                     a 16 16 0 0 1 5 11 
+                     v 126
+                     a 6 6 0 0 1 -6 6
+                     h -337.32501220703125
+                     a 6 6 0 0 1 -6 -6
+                     z"
+                     fill="#fff"
+                     ></path>
+                  </svg>
+      
+                  <!-- box-content -->
+                  <div class="z-[1000] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                    <div>
+                      <h3 class="font-mullish font-bold text-white leading-[1.2] text-[1.375rem]">
+                       Capital & Creditt
+                      </h3>
+                      <p class="font-mullish text-grayText mt-6">
+                        Current accounts for fast-growing businesses, supported by the best-in-class technology
+                      </p>
+                    </div>
+      
+                    <!-- hyper-link -->
+                    <div class="flex flex-row items-center cursor-pointer group">
+                      <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                      transition-all duration-200 flex flex-row">
+                      Know More
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                        stroke="currentColor" class="size-4 mt-1">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                      </svg>
+                      
+                      </a>
+                   </div>
+                   </div>
+                 </div>
+                  <!-- box-3 -->
+                  <div class="w-full min-h-[15rem] relative cursor-pointer featureCard2" >
+                    <img src="./assets/payouts-icon.svg" alt=""
+                    class="bg-lightBlue absolute right-3 top-3 w-12 h-12 rounded-full z-[80]
+                    transition-all duration-200">
+                    <!-- box-shape -->
+                     <svg
+                      viewBox="0 0 349.32501220703125"
+                      xmlns="http://www.w3.org/2000/svg"
+                      preserveAspectRatio="none"
+                      class="stroke-1 stroke-[#525a76] h-full w-full absolute z-[90] transition-all duration-200"
+                      style="stroke-opacity: 0.8"
+                      >
+                      
+                      <path
+                       d="m 0 6
+                       a 6 6 0 0 1 6 -6
+                       h 250.32501220703125
+                       a 16 16 0 0 1 11 5
+                       l 77 77
+                       a 16 16 0 0 1 5 11 
+                       v 126
+                       a 6 6 0 0 1 -6 6
+                       h -337.32501220703125
+                       a 6 6 0 0 1 -6 -6
+                       z"
+                       fill="#fff"
+                       ></path>
+                    </svg>
+        
+                    <!-- box-content -->
+                    <div class="z-[1000] absolute h-full w-full flex flex-col justify-between pl-5 py-6 pr-8">
+                      <div>
+                        <h3 class="font-mullish font-bold text-white leading-[1.2] text-[1.375rem]">
+                         Payouts
+                        </h3>
+                        <p class="font-mullish text-grayText mt-6">
+                          Current accounts for fast-growing businesses, supported by the best-in-class technology
+                        </p>
+                      </div>
+        
+                      <!-- hyper-link -->
+                      <div class="flex flex-row items-center cursor-pointer group">
+                        <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-grayBlue-50
+                        transition-all duration-200 flex flex-row">
+                        Know More
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                          stroke="currentColor" class="size-4 mt-1">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                        </svg>
+                        
+                        </a>
+                     </div>
+                     </div>
+                   </div>
+              </div>
+
+              <!-- demo-box -->
+               <div class="flex flex-row w-full items-center justify-evenly border border-slate-700
+                    mb-24 gap-y-6 p-8 relative rounded-md">
+                <p class="text-white font-mullish text-xl">
+                  Check out the live demo to learn how RazorpayX works.
+                  <span class="font-bold">
+                    No sign-up required!
+                  </span>
+                </p>
+
+                <button 
+                    class=" relative bg-lightBlue text-white flex items-center justify-start
+                            py-[14px] px-[18px] md:pr-[90px] rounded-md font-mullish font-bold
+                            hover:bg-lightBlue500 transition-all duration-200" > 
+                      Check out the demo
+                      <div class="w-12 h-[60px] bg-greenLight absolute right-6 skew-x-[20deg] flex justify-center items-center">
+                        <!-- arrow -->
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32" stroke-width="1.5" 
+                       stroke="currentColor" class="size-6 mt-1 -skew-x-[20deg]">
+                         <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                      </svg>
+                      </div>
+                      
+                    </button>
+               </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- new-feature -->
+       <section class="bg-white relative ">
+        <div class="relative w-11/12 max-w-[1080px] mx-auto pt-4">
+          <img src="./assets/feature-section1-dottedrows.png" alt=""
+          loading="lazy"
+          class="absolute w-[233px] left-[300px] -top-[6rem] z-[10]">
+          <img src="./assets/feature-section1-dottedrows.png" alt=""
+          loading="lazy"
+          class="absolute w-[233px] -right-[3.5rem] -top-[6rem] z-[10]">
+  
+          <div class="w-full grid grid-cols-3 gap-y-10 gap-x-4 relative z-[100]">
+            <!-- iteem-one -->
+             <div class="relative flex items-center z-0">
+              <h2 class="font-mullish font-extrabold text-4xl leading-[3.375rem] text-deepBlueHead">
+                New in the
+                <span class="text-lightBlue500">
+                 Razorpay
+                </span>
+                Product Suite
+              </h2>
+             </div>
+             
+             <!-- card-1 -->
+              <div class="p-10 bg-[url(./assets/instant-settlement-bg.svg)] w-full max-h-[300px] cursor-pointer
+                   bg-no-repeat hover:scale-105 transition-all duration-200
+                   hover:bg-[url(./assets/instant-settlement-bghover.svg)]
+                   bg-white">
+
+                <img src="./assets/razorpayXicon.svg" alt=""
+                class="w-10 h-10">
+
+                <h3 class="font-mullish text-lg font-bold pt-4">
+                  Corporate Cards
+                </h3>
+
+                <p class="font-mullish py-3 text-grayText leading-normal">
+                  Simplify your recurring international and team expenses with savings on 
+                  every spend . Save upto 10 lacs every month.
+                </p>
+                <!-- hyper-link -->
+                <div class="flex flex-row items-center cursor-pointer group">
+                  <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-lightBlue
+                  transition-all duration-200 flex flex-row">
+                  Know More
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                    stroke="currentColor" class="size-4 mt-1">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                  </svg>
+                  
+                  </a>
+               </div>
+              </div>
+
+              <!-- card-2 -->
+              <div class="p-10 bg-[url(./assets/instant-settlement-bg.svg)] w-full max-h-[300px] cursor-pointer
+              bg-no-repeat hover:scale-105 transition-all duration-200
+              hover:bg-[url(./assets/instant-settlement-bghover.svg)] bg-white">
+
+           <img src="./assets/razorpayXicon.svg" alt=""
+           class="w-10 h-10">
+
+           <h3 class="font-mullish text-lg font-bold pt-4">
+             Corporate Cards
+           </h3>
+
+           <p class="font-mullish py-3 text-grayText leading-normal">
+             Simplify your recurring international and team expenses with savings on 
+             every spend . Save upto 10 lacs every month.
+           </p>
+           <!-- hyper-link -->
+           <div class="flex flex-row items-center cursor-pointer group">
+             <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-lightBlue
+             transition-all duration-200 flex flex-row">
+             Know More
+             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+               stroke="currentColor" class="size-4 mt-1">
+               <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+             </svg>
+             
+             </a>
+          </div>
+         </div>
+
+               <!-- card-3 -->
+               <div class="p-10 bg-[url(./assets/instant-settlement-bg.svg)] w-full max-h-[300px] cursor-pointer
+               bg-no-repeat hover:scale-105 transition-all duration-200
+               hover:bg-[url(./assets/instant-settlement-bghover.svg)] bg-white">
+
+            <img src="./assets/razorpayXicon.svg" alt=""
+            class="w-10 h-10">
+
+            <h3 class="font-mullish text-lg font-bold pt-4">
+              Corporate Cards
+            </h3>
+
+            <p class="font-mullish py-3 text-grayText leading-normal">
+              Simplify your recurring international and team expenses with savings on 
+              every spend . Save upto 10 lacs every month.
+            </p>
+            <!-- hyper-link -->
+            <div class="flex flex-row items-center cursor-pointer group">
+              <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-lightBlue
+              transition-all duration-200 flex flex-row">
+              Know More
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                stroke="currentColor" class="size-4 mt-1">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+              </svg>
+              
+              </a>
+           </div>
+          </div>
+
+                <!-- card-4 -->
+                <div class="p-10 bg-[url(./assets/instant-settlement-bg.svg)] w-full max-h-[300px] cursor-pointer
+                bg-no-repeat hover:scale-105 transition-all duration-200
+                hover:bg-[url(./assets/instant-settlement-bghover.svg)] bg-white">
+
+             <img src="./assets/razorpayXicon.svg" alt=""
+             class="w-10 h-10">
+
+             <h3 class="font-mullish text-lg font-bold pt-4">
+               Corporate Cards
+             </h3>
+
+             <p class="font-mullish py-3 text-grayText leading-normal">
+               Simplify your recurring international and team expenses with savings on 
+               every spend . Save upto 10 lacs every month.
+             </p>
+             <!-- hyper-link -->
+             <div class="flex flex-row items-center cursor-pointer group">
+               <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-lightBlue
+               transition-all duration-200 flex flex-row">
+               Know More
+               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                 stroke="currentColor" class="size-4 mt-1">
+                 <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+               </svg>
+               
+               </a>
+            </div>
+            </div>
+
+                 <!-- card-5 -->
+                 <div class="p-10 bg-[url(./assets/instant-settlement-bg.svg)] w-full max-h-[300px] cursor-pointer
+                 bg-no-repeat hover:scale-105 transition-all duration-200
+                 hover:bg-[url(./assets/instant-settlement-bghover.svg)] bg-white">
+ 
+              <img src="./assets/razorpayXicon.svg" alt=""
+              class="w-10 h-10">
+ 
+              <h3 class="font-mullish text-lg font-bold pt-4">
+                Corporate Cards
+              </h3>
+ 
+              <p class="font-mullish py-3 text-grayText leading-normal">
+                Simplify your recurring international and team expenses with savings on 
+                every spend . Save upto 10 lacs every month.
+              </p>
+              <!-- hyper-link -->
+              <div class="flex flex-row items-center cursor-pointer group">
+                <a href="#" class="font-mullish font-bold text-lightBlue500 group-hover:text-lightBlue
+                transition-all duration-200 flex flex-row">
+                Know More
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                  stroke="currentColor" class="size-4 mt-1">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                </svg>
+                
+                </a>
+             </div>
+            </div>
+
+          </div>
+         </div>
+      
+       </section>
+       
+      
+       <!-- core features -->
+        <section class="w-full bg-[url(./assets/core-features-sectionBg.svg)] bg-no-repeat
+        bg-cover bg-center mt-14 relative corefeaturesection">
+
+          <div class="relative w-11/12 max-w-[1080px] mx-auto pt-4">
+            <h2 class="font-mullish font-bold text-2xl text-center text-white">
+               Features
+            </h2>
+
+            <div class="w-6 h-1 bg-greenLight mx-auto mt-4 mb-6"></div>
+
+            <p class="font-mullish text-center max-w-[450px] text-white mx-auto ">
+              Empower your business with all the right tools to accept online payments 
+              and provide the best customer experience
+            </p>
+
+            <div class="grid grid-cols-4 gap-[2rem] mt-8">
+              
+              <!-- card1 -->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+                <!-- card2-->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+                <!-- card3 -->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+                <!-- card4 -->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+                <!-- card5 -->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+                <!-- card6 -->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+                <!-- card7 -->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+                <!-- card8 -->
+              <div>
+                <img src="./assets/instant-activation-icon.svg" alt=""
+                loading="lazy">
+
+                <h3 class="font-mullish text-white text-lg font-bold my-4">
+                  Instant Activation
+                </h3>
+
+                <p class="font-mullish text-white opacity-80">
+                  Get activated and transact within 2 minutes.Completely online onboarding with 
+                  minimum documentation.
+                </p>
+               </div>
+
+               
+            </div>
+          </div>
+        </section>
+
+       
+      <!-- join-razorpay-section -->
+       <section class="bg-[#f5f8fe] relative pt-40 pb-12 -mt-[200px] -z-[100]">
+
+        <div class="relative w-11/12 max-w-[1080px] mx-auto pt-4 flex flex-row">
+              <!-- left-part -->
+               <div class="flex flex-col justify-center max-w-[calc(100%-500px)]">
+                <h2 class="font-mullish font-bold text-2xl text-deepBlueHead">
+                  Join the 50,00,000+ businesses using Razorpay
+                </h2>
+
+                <div class="w-6 h-1 bg-greenLight mb-10 my-4"></div>
+
+                <p class="font-mullish opacity-80">
+                  We make it easier for you to focus on building great product while we work on simplifying
+                  your payments. Become one of us by joining thousands of our happy users and simplify the 
+                  online payment experience for your customers.
+                </p>
+
+                <p class="font-mullish mt-6 opacity-80">
+                  Focus on your business while we handle the complexities of payments for you.
+                </p>
+               </div>
+
+               <!-- right-part -->
+                <div class="h-[500px] w-[500px] relative overflow-y-hidden">
+                  <div style="background: linear-gradient(180deg, #f4f8ff, #fff0)"
+                      class="absolute w-full h-[150px] top-0 z-50">
+                  </div>
+                  <img src="./assets/comanies.png" alt=""
+                   loading="lazy"
+                   class="absolute h-auto object-cover companiesList" >
+                  <div
+                     style="background: linear-gradient(0deg, #f4f8ff, #fff0)"
+                     class="absolute w-full h-[150px] bottom-0 z-50">
+                  </div>
+                </div>
+        </div>
+       </section>
+
+
+       <!-- Testimonial-section -->
+        <section class="relative">
+
+          <div class="w-11/12 max-w-[1300px] mx-auto relative py-20">
+                 <img src="./assets/feature-section1-dottedrows.png" alt=""
+                 class="absolute w-[200px] top-[8rem] left-[2rem] -z-10">
+
+                 <h2 class="font-mullish font-bold text-2xl text-deepBlueHead text-center">
+                   An Experience
+                   <br>
+                    People Love to Talk About
+                 </h2>
+
+                 <div class="w-6 h-1 bg-greenLight mb-10 my-4 mx-auto"></div>
+
+                 <!-- left-button -->
+                  <button class="absolute w-[100px] h-[100px] bg-[#f4f8ff] rounded-full left-0 top-1/2 flex 
+                          justify-center items-center">
+
+                   <div class="w-[65%] h-[65%] bg-[#f4f8ff] rounded-full flex justify-center items-center
+                         mix-blend-multiply">
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" stroke-width="1.5" 
+                        stroke="currentColor" class="size-6 mt-1 rotate-180">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                         </svg>
+
+                   </div>
+                  </button>
+
+                  <!-- right-button -->
+                  <button  class="absolute w-[100px] h-[100px] bg-[#f4f8ff] rounded-full right-0 top-1/2 flex 
+                           justify-center items-center">
+
+                    <div class="w-[65%] h-[65%] bg-[#f4f8ff] rounded-full flex justify-center items-center
+                          mix-blend-multiply">
+                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" stroke-width="1.5" 
+                         stroke="currentColor" class="size-6 mt-1 rotate-360">
+                         <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                         </svg>
+                    </div>
+                   </button>
+
+                   <!-- main-content -->
+                    <div class="flex flex-row max-w-[960px] items-center mx-auto my-20 space-x-[10rem]">
+
+                          <!-- left-img -->
+                          <img src="./assets/testimonial.jpg" alt=""
+                          loading="lazy"
+                          height="320px"
+                          width="320px"
+                          class="rounded-xl">
+
+                         <!-- right-part     -->
+                          <div class="max-w-[400px]">
+
+                            <img src="./assets/quotes.svg" alt=""
+                            loading="lazy"
+                            height="40px"
+                            width="35px"
+                            class="mb-2">
+
+                            <p class="font-mullish text-3xl opacity-30">
+                              Readymade Closed Wallet Solution For Quick Refunds
+                            </p>
+
+                            <a href="#" class="text-grayText italic underline">
+                              Learn More
+                            </a>
+
+                            <p class="font-mullish font-extrabold text-2xl">
+                              Lorem Ipsum
+                            </p>
+
+                            <p class="font-mullish text-md">
+                              CEO, XYZ Engineering Company
+                            </p>
+
+                            <img src="./assets/fake-company-logo.png" alt=""
+                            loading="lazy"
+                            width="80px"
+                            height="40px">
+
+                          </div>
+                    </div>
+
+                <!-- 6 dot-div -->
+                 <div class="flex flex-row mx-auto space-x-2 justify-center">
+                    <!-- dot-1-->
+                    <div class="h-[10px] w-[10px] bg-gray-300 rounded-full">
+                    </div>
+
+                    <!-- dot-2-->
+                    <div class="h-[10px] w-[10px] bg-lightBlue300 rounded-full">
+                    </div>
+
+                    <!-- dot-3-->
+                    <div class="h-[10px] w-[10px] bg-gray-300 rounded-full">
+                    </div>
+
+                    <!-- dot-4-->
+                    <div class="h-[10px] w-[10px] bg-gray-300 rounded-full">
+                    </div>
+
+                    <!-- dot-5-->
+                    <div class="h-[10px] w-[10px] bg-gray-300 rounded-full">
+                    </div>
+
+                    <!-- dot-6-->
+                    <div class="h-[10px] w-[10px] bg-gray-300 rounded-full">
+                    </div>
+                 </div>
+          </div>
+        </section>
+
+       
+        <!-- CTA -->
+         <section class="bg-[url(./assets/CTABg.svg)] bg-no-repeat w-full h-full bg-cover relative CTAsection">
+          <!-- main-content -->
+          <div class="w-11/12 max-w-[1080px] relative flex flex-row items-center justify-between space-x-20 mx-auto ">
+             <!-- left-part -->
+              <div class="space-y-8 max-w-[600px]">
+                      <h2 class="font-mullish font-bold text-2xl text-white">
+                        Supercharge your business with Razorpay
+                      </h2>
+
+                      <div class="w-6 h-1 bg-greenLight mb-10 my-4"></div>
+
+                      <p class="font-mullish text-white">
+                        Sign up now to experience the future of payments and offer <br> your
+                        customers the best Checkout experience.
+                      </p>
+
+                      <ul class="flex flex-row gap-x-11 gap-y-3 text-white flex-wrap">
+
+                        <li class="font-mullish text-white flex flex-row">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                       stroke="currentColor" class="size-6 text-greenLight">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                      </svg>
+
+                      <span>Quick onboarding</span>
+                        </li>
+
+                        <li class="font-mullish text-white flex flex-row">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                        stroke="currentColor" class="size-6 text-greenLight">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                      </svg>
+
+                      <span>Access to entire product suite</span>
+                        </li>
+
+                        <li class="font-mullish text-white flex flex-row">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                        stroke="currentColor" class="size-6 text-greenLight">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                       </svg>
+                      <span>API Access</span>
+                        </li>
+
+                        <li class="font-mullish text-white flex flex-row">
+                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" 
+                        stroke="currentColor" class="size-6 text-greenLight">
+                       <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                       </svg>
+                      <span>24x7 support</span>
+                        </li>
+
+                      </ul>
+
+                      <button class="py-2 px-4 font-mullish rounded-sm text-sm bg-white text-lightBlue300 border transition-all duration-200
+                           hover:text-lightBlue500 flex flex-row gap-1">Sign Up  
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32" stroke-width="1.5" 
+                            stroke="currentColor" class="size-6">
+                             <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                           </svg>
+                      </button>
+                  
+              </div>
+
+              <!-- right-wali-image -->
+               <img src="./assets/ctaImg.svg" alt=""
+               width="240px"
+               height="282px"
+               class="mt-16 pt-4">
+          </div>
+         </section>
+
+      
+        <!-- footer-section-->
+         <footer class="relative bg-white">
+          <!-- all-content -->
+            <div class="w-10/12 max-w-[1080px] grid grid-cols-4 relative items-center justify-center space-x-40 mx-auto">
+              <!-- first-div -->
+               <div>
+                <a href="/" class="cursor-pointer py-7 pr-7">
+                  <img src="./assets/logo-dark.svg"
+                  width="125px"
+                  height="30px">
+                 </a>
+        
+
+                <p class="font-mullish opacity-60">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur, in quam! Aliquam ipsum repellat unde reiciendis sit.
+                  Ex possimus magnam nulla excepturi temporibus asperiores delectus, voluptatibus iste, quas porro ve 
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, est quos veritatis minima recusandae totam. Maiores, sit 
+                </p>
+
+                <p class="font-mullish opacity-60 mt-6">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur, in quam! Aliquam ipsum repellat unde reiciendis sit. 
+                 Ex possimus magnam nulla excepturi temporibus asperiores delectus, voluptatibus iste, quas porro ve 
+                </p>
+
+                <p class="font-mullish opacity-60 mt-6">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur, in quam! Aliquam ipsum repellat unde reiciendis sit.
+                  Ex possimus magnam nulla excepturi temporibus asperiores delectus, voluptatibus iste, quas porro ve 
+                </p>
+
+                <p class="font-mullish opacity-50 mt-6 text-[13px]">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur, in quam! Aliquam ipsum repellat unde reiciendis sit.
+                  Ex possimus magnam nulla excepturi temporibus asperiores delectus, voluptatibus iste, quas porro vel
+                </p>
+
+                <h3 class="font-mullish font-bold text-deepBlueHead leading-[1.2] text-[20px] mt-6 mb-6">
+                  SUBSCRIBE TO OUR 
+                  <br> NEWSLETTER
+                </h3>
+
+                <!-- text And button -->
+                 <div class="flex flex-row border">
+                  <input type="text" placeholder="Enter your email-Id" 
+                  class="text-center">
+ 
+                  <button class="py-2 px-4 font-mullish text-sm bg-white text-lightBlue300  transition-all duration-200
+                           hover:text-lightBlue500 flex flex-row gap-1">Subscribe 
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32" stroke-width="1.5" 
+                            stroke="currentColor" class="size-6">
+                             <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                           </svg>
+                      </button>
+                 </div>
+
+                 <!-- for-image -->
+                  <div class="flex flex-row gap-x-4 mt-4">
+                    <img src="./assets/footer-certificate-1.png" alt=""
+                    loading="lazy"
+                    width="100px"
+                    height="22px">
+
+                    <img src="./assets/footer-certificate-2.jpg" alt=""
+                    loading="lazy"
+                    width="100px"
+                    height="22px">
+                  </div>
+               </div>
+
+               <!-- second-div -->
+                <div class="flex flex-col gap-y-4 h-full w-full">
+                  <h3 class="font-bold font-mullish">
+                    BANKING PLUS
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">RazorpayX</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Current Accounts</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Payouts</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Payout Links</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Corporate Credit Card</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">View Live Demo
+                    <span class="bg-greenLight text-white border text-center">NEW</span>
+                  </a>
+
+                  <h3 class="font-bold font-mullish">
+                    LENDING
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Razorpay Capital</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Instant Settlements</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Working Capital Loans</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Marketplace instant Settlements</a>
+
+
+                  <h3 class="font-bold font-mullish">
+                    RISK & FRAUD
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Thirdwatch</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">PrePay COD
+                    <span class="bg-greenLight text-white border text-center">NEW</span>
+                  </a>
+
+
+                  <h3 class="font-bold font-mullish">
+                    BECOME A PARTNER
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Refer and Earn</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">onboarding APIs</a>
+
+                  <h3 class="font-bold font-mullish">
+                    MORE
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Route</a>
+                  <a href="#" class="text-lightBlue500 underline-none">Invoices</a>
+                  <a href="#" class="text-lightBlue500 underline-none">Freelancer Payments</a>
+                  <a href="#" class="text-lightBlue500 underline-none">International</a>
+                  <a href="#" class="text-lightBlue500 underline-none">Flash Checkout</a>
+                  <a href="#" class="text-lightBlue500 underline-none">UPI</a>
+                  <a href="#" class="text-lightBlue500 underline-none">ePOs</a>
+
+                </div>
+
+                <!-- third-div -->
+                <div class="flex flex-col gap-y-4 h-full w-full">
+                  <h3 class="font-bold font-mullish">
+                    ACCEPT PAYMENTS
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Payment Gateway</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Payment Pages</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Payment Links</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">QR Codes</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Subscription</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Smart Collect
+                  </a>
+
+                  <h3 class="font-bold font-mullish">
+                    DEVELOPERS
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Docs</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Integrations</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">API Reference</a>
+
+
+                  <h3 class="font-bold font-mullish">
+                    RESOURCES
+                  </h3>
+                  <a href="#" class="text-lightBlue500 underline-none">Blog</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Customer Stories</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Events</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Chargeback Guide</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">settlement Guide</a>
+
+
+                  <h3 class="font-bold font-mullish">
+                    SOLUTIONS
+                  </h3>
+                  <a href="#" class="text-lightBlue500 underline-none">Education</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">E-commerce</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Saas</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">BFSI</a>
+
+
+                  <h3 class="font-bold font-mullish">
+                    FREE TOOLS
+                  </h3>
+                  <a href="#" class="text-lightBlue500 underline-none">GST Calculator</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Online TDS Payments</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">GST Number Search
+                    <span class="bg-greenLight text-white border text-center">NEW</span>
+                  </a>
+                </div>
+                  
+                <!-- forth-div -->
+                 <div  class="flex flex-col gap-y-4 h-full w-full">
+                  <h3 class="font-bold font-mullish">
+                    COMPANY
+                  </h3>
+
+                  <a href="#" class="text-lightBlue500 underline-none">About Us</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Careers
+                    <span class="bg-greenLight text-white border text-center">We're hiring</span>
+                  </a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Terms of Use</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Privacy Policy</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Grievance Redressal</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Responsible Disclasure</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Partners</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">White Papers</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Corporate Information</a>
+
+
+                  <h3 class="font-bold font-mullish">
+                    HELP & SUPPORT
+                  </h3>
+                  <a href="#" class="text-lightBlue500 underline-none">Support</a>
+
+                  <a href="#" class="text-lightBlue500 underline-none">Knowledge Base</a>
+
+
+                  <!-- other-content -->
+
+                  <h3 class="font-bold font-mullish mt-4 mb-4">
+                    FIND US ONLINE
+                  </h3>
+                   
+                  <!-- for-icon -->
+                  <div class="flex flex-row gap-4">
+                    <img src="./assets/facebook-icon.svg" alt="">
+                    <img src="./assets/twitter-icon.svg" alt="">
+                    <img src="./assets/instagram-icon.svg" alt="">
+                    <img src="./assets/github-icon.svg" alt="">
+                    <img src="./assets/linkedin-icon.svg" alt=""
+                    height="25px"
+                    width="25px">
+                  </div>
+
+                  <h3 class="font-bold font-mullish mt-4 mb-3">
+                    REGD. OFFICE ADDRESS
+                  </h3>
+
+                  <p class="font-mulish font-bold">
+                    Razorpay Software Private Limited.
+                    1st Floor, SIR Cyber,
+                    <br>
+                    22 Laskar Hosur Road, Adugodi,
+                    <br>
+                    Bengaluru, 560030,
+                    <br>
+                    Karnataka, India.
+                    <br>
+                    CIN: U72200KA2013PTC097389
+
+                    <!-- for-icon -->
+                    <div class="font-mulish font-bold flex flex-row mt-4">
+                      
+                      &copy Razorpay 2022
+                      <br>
+                      All Rights Reserved
+                    </div>
+                     
+                  </p>
+                 </div>
+              
+                </div>
+         </footer>
+
+    </div>
+</body>
+</html>
